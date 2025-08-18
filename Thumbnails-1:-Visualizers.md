@@ -1,448 +1,335 @@
 ### acrylic
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/acrylic.jpg)
 
 ### apollonian_twist
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/apollonian_twist.jpg)
 
 ### auditory_nerve
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/auditory_nerve.jpg)
 
 ### audiostream
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/audiostream.jpg)
 
 ### aurora
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/aurora.jpg)
 
 ### axis_mundi
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/axis_mundi.jpg)
 
 ### binary_black_holes
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/binary_black_holes.jpg)
 
 ### blue_sphere
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/blue_sphere.jpg)
 
 ### brainstorm
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/brainstorm.jpg)
 
 ### butterfly_effect
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/butterfly_effect.jpg)
 
 ### candy_jar
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/candy_jar.jpg)
 
 ### cathedral
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/cathedral.jpg)
 
 ### chaos_columns
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/chaos_columns.jpg)
 
 ### circuit_planet
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/circuit_planet.jpg)
 
 ### cloud_tunnel
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/cloud_tunnel.jpg)
 
 ### clown_wig
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/clown_wig.jpg)
 
 ### colorbeat
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/colorbeat.jpg)
 
 ### color_skein
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/color_skein.jpg)
 
 ### cube_field
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/cube_field.jpg)
 
 ### dalek
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/dalek.jpg)
 
 ### dancefloor
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/dancefloor.jpg)
 
 ### dark_disco
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/dark_disco.jpg)
 
 ### darkstar
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/darkstar.jpg)
 
 ### dartboard
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/dartboard.jpg)
 
 ### devilglass
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/devilglass.jpg)
 
 ### discotheque
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/discotheque.jpg)
 
 ### disco_tunnel
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/disco_tunnel.jpg)
 
 ### dragon_ring
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/dragon_ring.jpg)
 
 ### first_ones
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/first_ones.jpg)
 
 ### first_ones_corridor
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/first_ones_corridor.jpg)
 
 ### fmri
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### foggy
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### fortune_cookie
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### fractal_anxiety
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### fractal_dragon
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### fractaloscopic
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### fractured
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### fur_space
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### galaxy
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### gold_dust
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### hairy_eyeball
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### helldiver
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### hex_sound
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### hexagone
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### hypercolor
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### hyperlepsy
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### hypno_flower
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### interstellar
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### jello_cubes
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### jester
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### jitterbugs
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### julia_set
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### lava_lamp
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### lisa_simpson
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### lightbox4d
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### liquid_glass
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### lysergic_inception
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### maze
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### miami_vice
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### milkdrop_disco
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### mobius_maze
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### moire_scope
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### molten_glass
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### nebula
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### neon_lights
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### neon_rings
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### oil_slick
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### ozora_festival
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### paint_bomb
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### parametric
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### party_tree
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### party_tunnel
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### peacock_feathers
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### plasma_grid
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### plasma_wave
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### pointy_eyeball
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### protostar
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### psych_spin
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### pulse
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### red_vs_blue
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### ripple_grid
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### rollerbox
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### rubik_sound
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### scales
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### seizure_kitty
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### shadow_vessels
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### shattergrid
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### snap
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### soundwire
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### simple_plasma
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### spectrasound
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### spin_cycle
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### spirograph
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### sportsball
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### stained_glass
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### stained_glass_orchid
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### star_sticks
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### synthwave_rings
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### terror_tunnel
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### the_machine
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### the_ring
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### tiedye
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### timetravel
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### toni_disk
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### tron_bowling
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### unstable_plasma
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### vertigo
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### warp_speed
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### warp_tunnel
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### weave
-* [Original]()
-* ![thumbnail]()
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/xxx.jpg)
 
 ### what_dreams
-
-* [Original](https://www.shadertoy.com/view/wddGWM)
-* ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/what_dreams.jpg)
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/what_dreams.jpg)
 
 ### whirlpool
-* [Original](https://www.shadertoy.com/view/wXV3zt)
-* ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/whirlpool.jpg)
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/whirlpool.jpg)
