@@ -4,4 +4,8 @@ These are screenshots of the visualizers running by themselves. Of course, they'
 
 ### FX Thumbnails
 
-By definition an FX is applied to a visualizer, so I tried to pick a combo that shows off the effect as best as possible.
+By definition an FX is applied to a visualizer, so I tried to pick a combo that shows off the effect as best as possible. These are even harder to understand from a still image, but once again, it'll give you a general idea of what's available and what it does.
+
+### TODO
+
+I will update the lists to indicate which are music-reactive, and which have configurable parameters. (Note that if you make changes to the viz or FX .conf files, those will be overwritten when you install an update -- save copies of anything you customize.)
