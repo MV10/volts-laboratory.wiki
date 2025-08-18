@@ -440,8 +440,8 @@
 
 ### what_dreams
 
-* [Original]()
-* ![thumbnail]()
+* [Original](https://www.shadertoy.com/view/wddGWM)
+* ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/what_dreams.jpg)
 
 ### whirlpool
 * [Original](https://www.shadertoy.com/view/wXV3zt)
