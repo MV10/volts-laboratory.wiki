@@ -444,5 +444,5 @@
 * ![thumbnail]()
 
 ### whirlpool
-* [Original]()
-* ![thumbnail]()
+* [Original](https://www.shadertoy.com/view/wXV3zt)
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/whirlpool.jpg)
