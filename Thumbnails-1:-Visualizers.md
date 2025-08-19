@@ -11,7 +11,7 @@
 ### audiostream :musical_note:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/audiostream.jpg)
 
-### aurora :gear:
+### aurora :musical_note: :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/aurora.jpg)
 
 ### axis_mundi :musical_note:
