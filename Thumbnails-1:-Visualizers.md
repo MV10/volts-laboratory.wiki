@@ -163,7 +163,7 @@
 ### lightbox4d
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/lightbox4d.jpg)
 
-### liquid_glass
+### liquid_glass :musical_note:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/liquid_glass.jpg)
 
 ### lysergic_inception
