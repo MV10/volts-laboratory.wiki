@@ -1,6 +1,7 @@
 ### acrylic
+> :musical_note:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/acrylic.jpg)
-:musical_note:
+
 
 ### apollonian_twist
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/apollonian_twist.jpg)
