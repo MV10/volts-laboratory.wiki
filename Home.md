@@ -9,4 +9,4 @@ By definition an FX is applied to a visualizer, so I tried to pick a combo that 
 ### Annotations
 
 * :musical_note: indicates the viz or FX is audio-reactive.
-* :gear: indicates the FX has parameters that a viz .conf can adjust.
+* :gear: indicates the FX has parameters that the FX config and/or the viz config file can adjust.
