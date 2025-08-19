@@ -10,7 +10,7 @@
 ### audiostream :musical_note:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/audiostream.jpg)
 
-### aurora
+### aurora :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/aurora.jpg)
 
 ### axis_mundi :musical_note:
@@ -34,7 +34,7 @@
 ### cathedral
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/cathedral.jpg)
 
-### chaos_columns :musical_note:
+### chaos_columns :musical_note: :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/chaos_columns.jpg)
 
 ### circuit_planet
@@ -175,7 +175,7 @@
 ### miami_vice :musical_note:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/miami_vice.jpg)
 
-### milkdrop_disco :musical_note:
+### milkdrop_disco :musical_note: :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/milkdrop_disco.jpg)
 
 ### mobius_maze :musical_note:
@@ -229,7 +229,7 @@
 ### protostar
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/protostar.jpg)
 
-### psych_spin
+### psych_spin :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/psych_spin.jpg)
 
 ### pulse :musical_note:
@@ -250,7 +250,7 @@
 ### scales :musical_note:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/scales.jpg)
 
-### seizure_kitty :musical_note:
+### seizure_kitty :musical_note: :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/seizure_kitty.jpg)
 
 ### shadow_vessels :musical_note:
@@ -289,7 +289,7 @@
 ### star_sticks :musical_note:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/star_sticks.jpg)
 
-### synthwave_rings :musical_note:
+### synthwave_rings :musical_note: :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/synthwave_rings.jpg)
 
 ### terror_tunnel
@@ -328,7 +328,7 @@
 ### weave :musical_note:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/weave.jpg)
 
-### what_dreams
+### what_dreams :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/what_dreams.jpg)
 
 ### whirlpool
