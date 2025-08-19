@@ -1,4 +1,4 @@
-### blaze
+### blaze :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/blaze.jpg)
 
 ### boxed
@@ -25,7 +25,7 @@
 ### glass_blocks
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/glass_blocks.jpg)
 
-### hall_of_mirrors
+### hall_of_mirrors :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/hall_of_mirrors.jpg)
 
 ### hue_jazz
@@ -37,13 +37,13 @@
 ### mandelbrot
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/mandelbrot.jpg)
 
-### meltdown
+### meltdown :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/meltdown.jpg)
 
 ### nautilus
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/nautilus.jpg)
 
-### neon_motion
+### neon_motion :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/neon_motion.jpg)
 
 ### oil_painting
@@ -88,7 +88,7 @@
 ### staircase
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/staircase.jpg)
 
-### swirly
+### swirly :musical_note: :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/swirly.jpg)
 
 ### time_blur
