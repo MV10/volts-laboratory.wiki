@@ -49,7 +49,7 @@
 ### colorbeat :musical_note:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/colorbeat.jpg)
 
-### color_skein
+### color_skein :musical_note:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/color_skein.jpg)
 
 ### cube_field
