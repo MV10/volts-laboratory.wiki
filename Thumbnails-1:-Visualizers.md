@@ -1,5 +1,5 @@
 ### acrylic
-> :musical_note:
+:musical_note: <br/>
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/acrylic.jpg)
 
 
