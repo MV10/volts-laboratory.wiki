@@ -41,6 +41,9 @@
 ### circuit_planet
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/circuit_planet.jpg)
 
+### cleanflight :musical_note:
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/cleanflight.jpg)
+
 ### cloud_tunnel
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/cloud_tunnel.jpg)
 
