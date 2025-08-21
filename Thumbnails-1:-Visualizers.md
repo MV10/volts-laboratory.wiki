@@ -5,85 +5,85 @@
 ### apollonian_twist
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/apollonian_twist.jpg)
 
-### auditory_nerve :musical_note:
+### auditory_nerve 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/auditory_nerve.jpg)
 
-### audiostream :musical_note:
+### audiostream 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/audiostream.jpg)
 
-### aurora :musical_note: :gear:
+### aurora 🎵⚙️
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/aurora.jpg)
 
-### axis_mundi :musical_note:
+### axis_mundi 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/axis_mundi.jpg)
 
-### binary_black_holes :musical_note:
+### binary_black_holes 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/binary_black_holes.jpg)
 
-### blue_sphere :musical_note:
+### blue_sphere 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/blue_sphere.jpg)
 
-### brainstorm :musical_note:
+### brainstorm 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/brainstorm.jpg)
 
 ### butterfly_effect
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/butterfly_effect.jpg)
 
-### candy_jar :musical_note:
+### candy_jar 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/candy_jar.jpg)
 
-### cathedral :musical_note:
+### cathedral 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/cathedral.jpg)
 
-### chaos_columns :musical_note: :gear:
+### chaos_columns 🎵⚙️
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/chaos_columns.jpg)
 
 ### circuit_planet
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/circuit_planet.jpg)
 
-### cleanflight :musical_note:
+### cleanflight 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/cleanflight.jpg)
 
 ### cloud_tunnel
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/cloud_tunnel.jpg)
 
-### clown_wig :musical_note:
+### clown_wig 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/clown_wig.jpg)
 
-### colorbeat :musical_note:
+### colorbeat 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/colorbeat.jpg)
 
-### color_skein :musical_note:
+### color_skein 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/color_skein.jpg)
 
 ### cube_field
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/cube_field.jpg)
 
-### dalek :musical_note:
+### dalek 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/dalek.jpg)
 
-### dancefloor :musical_note:
+### dancefloor 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/dancefloor.jpg)
 
-### dark_disco :musical_note:
+### dark_disco 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/dark_disco.jpg)
 
 ### darkstar
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/darkstar.jpg)
 
-### dartboard :musical_note:
+### dartboard 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/dartboard.jpg)
 
-### devilglass :musical_note:
+### devilglass 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/devilglass.jpg)
 
-### discotheque :musical_note:
+### discotheque 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/discotheque.jpg)
 
 ### disco_tunnel
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/disco_tunnel.jpg)
 
-### dragon_ring :musical_note:
+### dragon_ring 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/dragon_ring.jpg)
 
 ### first_ones
@@ -95,22 +95,22 @@
 ### fmri
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fmri.jpg)
 
-### foggy :musical_note:
+### foggy 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/foggy.jpg)
 
 ### fortune_cookie
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fortune_cookie.jpg)
 
-### fractal_anxiety :musical_note:
+### fractal_anxiety 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fractal_anxiety.jpg)
 
-### fractal_dragon :musical_note:
+### fractal_dragon 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fractal_dragon.jpg)
 
-### fractaloscopic :musical_note:
+### fractaloscopic 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fractaloscopic.jpg)
 
-### fractured :musical_note:
+### fractured 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fractured.jpg)
 
 ### fur_space
@@ -122,7 +122,7 @@
 ### gold_dust
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/gold_dust.jpg)
 
-### hairy_eyeball :musical_note:
+### hairy_eyeball 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/hairy_eyeball.jpg)
 
 ### helldiver
