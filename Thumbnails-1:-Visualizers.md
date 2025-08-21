@@ -1,4 +1,4 @@
-### acrylic :musical_note:
+### acrylic 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/acrylic.jpg)
 
 
