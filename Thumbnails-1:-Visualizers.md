@@ -179,121 +179,121 @@
 ### miami_vice 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/miami_vice.jpg)
 
-### milkdrop_disco 🎵 :gear:
+### milkdrop_disco 🎵⚙️
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/milkdrop_disco.jpg)
 
-### mobius_maze :musical_note:
+### mobius_maze 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/mobius_maze.jpg)
 
-### moire_scope :musical_note:
+### moire_scope 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/moire_scope.jpg)
 
 ### molten_glass
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/molten_glass.jpg)
 
-### nebula :musical_note:
+### nebula 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/nebula.jpg)
 
-### neon_lights :musical_note:
+### neon_lights 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/neon_lights.jpg)
 
-### neon_rings :musical_note:
+### neon_rings 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/neon_rings.jpg)
 
 ### oil_slick
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/oil_slick.jpg)
 
-### ozora_festival :musical_note:
+### ozora_festival 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/ozora_festival.jpg)
 
-### paint_bomb :musical_note:
+### paint_bomb 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/paint_bomb.jpg)
 
-### parametric :musical_note:
+### parametric 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/parametric.jpg)
 
-### party_tree :musical_note:
+### party_tree 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/party_tree.jpg)
 
-### party_tunnel :musical_note:
+### party_tunnel 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/party_tunnel.jpg)
 
-### peacock_feathers :musical_note:
+### peacock_feathers 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/peacock_feathers.jpg)
 
-### plasma_grid :musical_note:
+### plasma_grid 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/plasma_grid.jpg)
 
 ### plasma_wave
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/plasma_wave.jpg)
 
-### pointy_eyeball :musical_note:
+### pointy_eyeball 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/pointy_eyeball.jpg)
 
 ### protostar
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/protostar.jpg)
 
-### psych_spin :gear:
+### psych_spin ⚙️
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/psych_spin.jpg)
 
-### pulse :musical_note:
+### pulse 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/pulse.jpg)
 
-### red_vs_blue :musical_note:
+### red_vs_blue 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/red_vs_blue.jpg)
 
 ### ripple_grid
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/ripple_grid.jpg)
 
-### rollerbox :musical_note:
+### rollerbox 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/rollerbox.jpg)
 
-### rubik_sound :musical_note:
+### rubik_sound 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/rubik_sound.jpg)
 
-### scales :musical_note:
+### scales 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/scales.jpg)
 
-### seizure_kitty :musical_note: :gear:
+### seizure_kitty 🎵⚙️
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/seizure_kitty.jpg)
 
-### shadow_vessels :musical_note:
+### shadow_vessels 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/shadow_vessels.jpg)
 
-### shattergrid :musical_note:
+### shattergrid 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/shattergrid.jpg)
 
 ### snap
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/snap.jpg)
 
-### soundwire :musical_note:
+### soundwire 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/soundwire.jpg)
 
 ### simple_plasma
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/simple_plasma.jpg)
 
-### spectrasound :musical_note:
+### spectrasound 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/spectrasound.jpg)
 
-### spin_cycle :musical_note:
+### spin_cycle 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/spin_cycle.jpg)
 
-### spirograph :musical_note:
+### spirograph 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/spirograph.jpg)
 
-### sportsball :musical_note:
+### sportsball 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/sportsball.jpg)
 
-### stained_glass :musical_note:
+### stained_glass 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/stained_glass.jpg)
 
-### stained_glass_orchid :musical_note:
+### stained_glass_orchid 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/stained_glass_orchid.jpg)
 
-### star_sticks :musical_note:
+### star_sticks 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/star_sticks.jpg)
 
-### synthwave_rings :musical_note: :gear:
+### synthwave_rings 🎵⚙️
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/synthwave_rings.jpg)
 
 ### terror_tunnel
@@ -302,7 +302,7 @@
 ### the_machine
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/the_machine.jpg)
 
-### the_ring :musical_note:
+### the_ring 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/the_ring.jpg)
 
 ### tiedye
@@ -311,16 +311,16 @@
 ### timetravel
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/timetravel.jpg)
 
-### toni_disk :musical_note:
+### toni_disk 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/toni_disk.jpg)
 
 ### tron_bowling
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/tron_bowling.jpg)
 
-### tron_topology :musical_note:
+### tron_topology 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/tron_topology.jpg)
 
-### unstable_plasma :musical_note:
+### unstable_plasma 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/unstable_plasma.jpg)
 
 ### vertigo
@@ -329,13 +329,13 @@
 ### warp_speed
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/warp_speed.jpg)
 
-### warp_tunnel :musical_note:
+### warp_tunnel 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/warp_tunnel.jpg)
 
-### weave :musical_note:
+### weave 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/weave.jpg)
 
-### what_dreams :gear:
+### what_dreams ⚙️
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/what_dreams.jpg)
 
 ### whirlpool
