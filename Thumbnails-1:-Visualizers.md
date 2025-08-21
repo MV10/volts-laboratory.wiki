@@ -32,7 +32,7 @@
 ### candy_jar :musical_note:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/candy_jar.jpg)
 
-### cathedral
+### cathedral :musical_note:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/cathedral.jpg)
 
 ### chaos_columns :musical_note: :gear:
