@@ -128,7 +128,7 @@
 ### helldiver
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/helldiver.jpg)
 
-### hex_sound :musical_note:
+### hex_sound 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/hex_sound.jpg)
 
 ### hexagone
@@ -137,49 +137,49 @@
 ### hypercolor
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/hypercolor.jpg)
 
-### hyperlepsy :musical_note:
+### hyperlepsy 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/hyperlepsy.jpg)
 
 ### hypno_flower
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/hypno_flower.jpg)
 
-### interstellar :musical_note:
+### interstellar 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/interstellar.jpg)
 
-### jello_cubes :musical_note:
+### jello_cubes 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/jello_cubes.jpg)
 
-### jester :musical_note:
+### jester 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/jester.jpg)
 
-### jitterbugs :musical_note:
+### jitterbugs 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/jitterbugs.jpg)
 
-### julia_set :musical_note:
+### julia_set 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/julia_set.jpg)
 
 ### lava_lamp
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/lava_lamp.jpg)
 
-### lisa_simpson :musical_note:
+### lisa_simpson 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/lisa_simpson.jpg)
 
 ### lightbox4d
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/lightbox4d.jpg)
 
-### liquid_glass :musical_note:
+### liquid_glass 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/liquid_glass.jpg)
 
 ### lysergic_inception
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/lysergic_inception.jpg)
 
-### maze :musical_note:
+### maze 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/maze.jpg)
 
-### miami_vice :musical_note:
+### miami_vice 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/miami_vice.jpg)
 
-### milkdrop_disco :musical_note: :gear:
+### milkdrop_disco 🎵 :gear:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/milkdrop_disco.jpg)
 
 ### mobius_maze :musical_note:
