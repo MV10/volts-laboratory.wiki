@@ -317,6 +317,9 @@
 ### tron_bowling
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/tron_bowling.jpg)
 
+### tron_topology :musical_note:
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/tron_topology.jpg)
+
 ### unstable_plasma :musical_note:
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/unstable_plasma.jpg)
 
