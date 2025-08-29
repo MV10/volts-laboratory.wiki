@@ -88,6 +88,9 @@
 ### staircase
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/staircase.jpg)
 
+### starship
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/starship.jpg)
+
 ### swirly 🎵⚙️
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/swirly.jpg)
 
