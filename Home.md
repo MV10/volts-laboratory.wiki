@@ -1,3 +1,5 @@
+Note that some thumbnails may reflect new additions that aren't yet distributed with Monkey Hi Hat. Like everything else in the repository, they may also rely on program features which also have not been distributed yet. But if you see them here, you can be sure I do intend to distribute them.
+
 ### Visualization Thumbnails
 
 These are screenshots of the visualizers running by themselves. Of course, they're static images and _movement_ is part of the point of this stuff, but it'll give you a good idea of what these things are like. It's also useful if you remember one you want to see, but have no idea what cornball name I dreamed up for it.
