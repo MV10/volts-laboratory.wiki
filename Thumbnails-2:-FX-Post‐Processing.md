@@ -76,6 +76,9 @@
 ### slimed
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/slimed.jpg)
 
+### sobel
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/sobel.jpg)
+
 ### sparkle
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/fx/sparkle.jpg)
 
