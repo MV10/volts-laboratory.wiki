@@ -260,6 +260,9 @@
 ### shadow_vessels 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/shadow_vessels.jpg)
 
+### shard 🎵
+![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/shard.jpg)
+
 ### shattergrid 🎵
 ![thumbnail](https://raw.githubusercontent.com/MV10/volts-laboratory/refs/heads/master/thumbnails/shattergrid.jpg)
 
