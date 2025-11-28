@@ -14,7 +14,4 @@ By definition an FX is applied to a visualizer, so I tried to pick a combo that 
 * :gear: indicates the shader has settings that can be adjusted in the viz or FX config file's `[uniforms]` section.
 * Note that a viz can also modify FX settings via `[fx-uniforms:fxname]` sections in the viz config file.
 
-### Good Monkey
-
-<img width="896" height="1344" alt="image" src="https://github.com/user-attachments/assets/d0064c56-9e1b-4dc7-878c-fd7be5859221" />
 
